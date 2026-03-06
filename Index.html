@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri Foto</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    text-align:center;
+}
+
+header{
+    background:#333;
+    color:white;
+    padding:20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>tentang saya</h1>
+<p>Koleksi foto sederhana tantang saya</p>
+</header>
+
+<div class="gallery">
+<img src="https://i.ibb.co.com/Txx6PG4D/550ce12613b9cc9807f7f4ff4aa58c1e.jpg">
+<img src="https://i.ibb.co.com/TDjg0RTB/59c1426dbdd7fa26e75d09132e163dd0.jpg">
+<img src="https://i.ibb.co.com/dJLmXWxm/a54add399d408da2b4fed8e776cf6f44.jpg">
+<img src="https://i.ibb.co.com/gLzKc8TT/a7dddfae831fe816e94d2777726fe267.jpg">
+<img src="https://i.ibb.co.com/gbzZnZNg/13f0ce14893e31b572ed2e155a07c576.jpg">
+<img src="https://i.ibb.co.com/dsk8gbYK/b2d21fa489601c6eec7ed7c89d39d902.jpg">
+</div>
+
+</body>
+</html>
